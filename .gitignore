@@ -1,0 +1,35 @@
+# Environment variables and secrets
+.env
+**/.env
+
+# Python
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+.coverage
+htmlcov/
+coverage.xml
+
+# Test reports
+.pytest_cache/
+
+# Local backup files
+*.backup
